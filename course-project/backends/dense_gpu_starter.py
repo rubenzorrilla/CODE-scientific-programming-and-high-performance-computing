@@ -9,7 +9,10 @@ from __future__ import annotations
 from numpy.typing import ArrayLike, NDArray
 
 
-def allocate_global_system(number_of_nodes: int):
+def allocate_global_system(
+    number_of_nodes: int,
+    elements: ArrayLike
+):
     """Allocate a dense global LHS and RHS on a GPU-capable backend."""
     raise NotImplementedError(
         "Dense GPU starter: allocate dense arrays using your GPU array library."
