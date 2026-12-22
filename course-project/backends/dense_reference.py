@@ -12,7 +12,10 @@ from numpy.typing import ArrayLike, NDArray
 import visualization
 
 
-def allocate_global_system(number_of_nodes: int) -> tuple[NDArray[np.float64], NDArray[np.float64]]:
+def allocate_global_system(
+    number_of_nodes: int,
+    elements: ArrayLike
+) -> tuple[NDArray[np.float64], NDArray[np.float64]]:
     """Allocate a dense global stiffness matrix and forcing vector.
 
     Parameters
