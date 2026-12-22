@@ -9,7 +9,10 @@ from __future__ import annotations
 from numpy.typing import ArrayLike, NDArray
 
 
-def allocate_global_system(number_of_nodes: int):
+def allocate_global_system(
+    number_of_nodes: int,
+    elements: ArrayLike
+):
     """Allocate a sparse global LHS and a dense RHS."""
     raise NotImplementedError(
         "Sparse starter: allocate a sparse matrix for the LHS and a dense "
