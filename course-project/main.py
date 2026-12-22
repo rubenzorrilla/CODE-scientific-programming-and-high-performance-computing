@@ -101,7 +101,8 @@ def run_workflow(
     )
 
     # 4. Global allocation and assembly: student backend.
-    global_lhs, global_rhs = backend.allocate_global_system(coordinates.shape[0])
+    global_lhs, global_rhs = backend.allocate_global_system(
+        coordinates.shape[0], elements)
     global_lhs, global_rhs = backend.assemble_global_system(
         global_lhs, global_rhs, element_lhs, element_rhs, elements
     )
