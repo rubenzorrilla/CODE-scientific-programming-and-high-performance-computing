@@ -9,7 +9,10 @@ from __future__ import annotations
 from numpy.typing import ArrayLike, NDArray
 
 
-def allocate_global_system(number_of_nodes: int):
+def allocate_global_system(
+    number_of_nodes: int,
+    elements: ArrayLike
+):
     """Allocate a sparse global LHS and dense RHS on a GPU-capable backend."""
     raise NotImplementedError(
         "Sparse GPU starter: allocate a sparse matrix and a dense RHS on your "
